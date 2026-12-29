@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="core">
+      <UniqueIdentifier>{0b839771-aded-498b-9b0d-eddcc4978a32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="graphics">
+      <UniqueIdentifier>{35403da4-c72b-4b2c-a16f-db76f02c339b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="desktop">
+      <UniqueIdentifier>{b6727ac5-2fc7-4e21-bdfa-8e73035ea1b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="face detector">
+      <UniqueIdentifier>{7a2861ff-0c08-4480-8228-7cb62c51f813}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vision">
+      <UniqueIdentifier>{c8edf700-c479-453a-9a6d-42e9624d6f2a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hand gesture">
+      <UniqueIdentifier>{f4afa70b-0136-4319-83b8-af2044d4f0d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="gesture recognition">
+      <UniqueIdentifier>{aa1bb874-14b8-4676-ad60-f441f7c63503}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="controller.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="renderer.cpp">
+      <Filter>graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="overlay.cpp">
+      <Filter>desktop</Filter>
+    </ClCompile>
+    <ClCompile Include="detector.cpp">
+      <Filter>face detector</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier.cpp">
+      <Filter>vision</Filter>
+    </ClCompile>
+    <ClCompile Include="gesture.cpp">
+      <Filter>hand gesture</Filter>
+    </ClCompile>
+    <ClCompile Include="classifier.cpp">
+      <Filter>gesture recognition</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="controller.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="renderer.h">
+      <Filter>graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="overlay.h">
+      <Filter>desktop</Filter>
+    </ClInclude>
+    <ClInclude Include="detector.h">
+      <Filter>face detector</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier.h">
+      <Filter>vision</Filter>
+    </ClInclude>
+    <ClInclude Include="gesture.h">
+      <Filter>hand gesture</Filter>
+    </ClInclude>
+    <ClInclude Include="classifier.h">
+      <Filter>gesture recognition</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="..\..\opencv\sources\data\haarcascades_cuda\haarcascade_frontalface_default.xml">
+      <Filter>Resource Files</Filter>
+    </Xml>
+  </ItemGroup>
+</Project>
